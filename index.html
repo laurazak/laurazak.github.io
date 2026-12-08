@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio Laura Maria Zaccone</title>
+<meta name="claude:search" content="Portfolio di una creative director: progetti di pubblicità, design, stand fieristici ed eventi per grandi marchi, con immagini dei lavori e un progetto musicale attuale. Impaginato come una rivista, con testata, servizio principale e schede progetto illustrate. Simile a un book d'agenzia o a un portfolio creativo online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, elegante e sicura: il book di un'agenzia di pubblicità
+   IDEA una rivista: testata, servizio di apertura, schede progetto, ultima pagina "Oggi"
+   PICTURE le foto vere dei lavori, grandi, una per progetto; Juventus come galleria
+   COLOUR bianco carta, inchiostro #141414, rosso vermiglio #C8361C; banda nera e oro per Amen Hallelujah
+   TYPE DM Serif Display per titoli, Inter per testo
+   LAYOUT testata a tutta larghezza, servizio di apertura con foto larga, griglia a due colonne; su telefono una colonna */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121110);--ink:light-dark(#141414,#f2eee8);--mute:light-dark(#4a4a4a,#bdb7ad);--line:light-dark(#141414,#f2eee8);--soft:light-dark(#f4efe6,#1d1b19);--acc:light-dark(#c8361c,#ff6a4d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+.serif{font-family:"DM Serif Display",Georgia,serif;font-weight:400}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.mast{padding-top:28px}
+.top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 20px;font-size:14px;color:var(--mute);border-bottom:1px solid var(--line);padding-bottom:10px}
+.mast h1{margin:14px 0 6px;font-size:clamp(64px,15vw,190px);line-height:.88;letter-spacing:-.02em;text-align:center}
+.who{display:flex;flex-direction:column;align-items:center;gap:2px;border-top:2px solid var(--line);border-bottom:2px solid var(--line);padding:12px 0;text-align:center}
+.who b{font-size:20px;letter-spacing:.02em}
+.who span{font-size:15px;color:var(--mute)}
+.lead{font-size:clamp(22px,2.6vw,30px);line-height:1.3;margin:28px 0 0;text-align:left}
+.lead em{color:var(--acc)}
+</style>
+<header class="mast wrap">
+<div class="top"><span>Portfolio · Edizione 2026</span><a href="mailto:laurazaccone2@gmail.com">laurazaccone2@gmail.com</a><span>+34 611 279 474 · +39 351 859 5365</span></div>
+<h1 class="serif">Portfolio</h1>
+<div class="who"><b>Laura Maria Zaccone</b><span>Creative Director &amp; Problem Solver · Marketing · Eventi · Comunicazione</span></div>
+<p class="lead serif">Pubblicità, design, stand ed eventi per grandi marchi, Torino 2002–2013.<br><em>E il progetto di oggi.</em></p>
+</header>
+
+<style>
+.feat{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:end;padding-top:clamp(36px,5vw,64px)}
+.feat img{width:100%;height:auto;background:var(--soft)}
+.kick{color:var(--acc);font-weight:700;font-size:14px}
+.feat h2{font-size:clamp(36px,4.6vw,56px);line-height:1.02;letter-spacing:-.02em;margin:6px 0 12px}
+.feat p{margin:0 0 10px;max-width:60ch}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.tags span{font-size:13px;border:1px solid var(--line);padding:3px 10px;border-radius:99px}
+@media(max-width:760px){.feat{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="wrap feat">
+<img src="bardonecchia.jpg" alt="Logo di Bardonecchia con la farfalla e il payoff La montagna da spettacolo" width="1460" height="563">
+<div>
+<div class="kick">Servizio di apertura</div>
+<h2 class="serif">Olimpiadi Invernali 2006</h2>
+<p>Comune di Bardonecchia, sede olimpica: restyling di logo e immagine coordinata, con il payoff «La montagna da spettacolo».</p>
+<p>Dalla grafica alla personalizzazione degli spazi: banner, cartelloni e materiali di comunicazione per le Olimpiadi.</p>
+<div class="tags"><span>Advertising</span><span>Design</span></div>
+</div>
+</section>
+
+<style>
+.sec{padding-top:clamp(44px,6vw,80px)}
+.sech{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px 16px;border-top:2px solid var(--line);padding-top:12px;margin-bottom:20px}
+.sech h2{margin:0;font-size:clamp(32px,4vw,48px);line-height:1.05}
+.sech p{margin:0;color:var(--mute)}
+.juve{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,32px)}
+.juve figure{margin:0}
+.juve img{width:100%;height:auto;background:var(--soft)}
+.juve .big{grid-column:1/-1}
+.juve .over{position:relative}
+.yr{margin:10px 0 0;font-size:15px;color:var(--mute)}
+.yr b{display:block;font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:clamp(28px,3.4vw,44px);line-height:1.05;color:var(--ink);margin-bottom:4px}
+.juve .over figcaption{position:absolute;left:31%;right:2%;top:3%;margin:0;font-size:clamp(15px,1.5vw,19px);line-height:1.5;color:#2a2a2a;max-width:none}
+.juve .over figcaption b{display:block;font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:clamp(28px,3.4vw,44px);line-height:1.05;color:#141414;margin-bottom:8px}
+@media(max-width:900px){.juve .over figcaption{position:static!important;margin-top:8px;font-size:15px;color:var(--mute)}.juve .over figcaption b{font-size:28px;color:var(--ink)}}
+figcaption{font-size:15px;color:var(--mute);margin-top:8px;max-width:70ch}
+figcaption b{color:var(--ink)}
+@media(max-width:700px){.juve{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="wrap sec" aria-labelledby="juve">
+<div class="sech"><h2 id="juve" class="serif">Juventus</h2><p>Abbigliamento, campagne, packaging ed eventi</p></div>
+<div class="juve">
+<figure class="big over"><img src="juventus-girl.jpg" alt="Linea di abbigliamento Juventus Girl" loading="lazy"><figcaption><b>Juventus Girl</b>Dall'idea al mercato: linea di abbigliamento sportivo femminile, dal design al cartamodello fino ai quantitativi di vendita. Evento, materiali e concorso «testimonial Juventus», con le vincitrici protagoniste dello shooting.<div class="tags"><span>Advertising</span><span>Design</span><span>Eventi</span><span>Promozioni</span></div></figcaption></figure>
+<figure class="big over"><figcaption style="position:static;margin:0 0 16px"><b>Juventus Soccer School · Due stagioni di campagne</b>Dal lancio all'anno successivo: ideazione e sviluppo delle campagne per le scuole calcio Juventus, con brochure, sito internet, flyer, spot e presentazione alla stampa.<div class="tags"><span>Advertising</span><span>Design</span><span>Eventi</span></div></figcaption><p class="yr" style="margin:0 0 12px"><b>Primo anno</b>La campagna di lancio.</p><img src="juventus-school-2.jpg" alt="Brochure della prima campagna Juventus Soccer School, copertina e pagine interne" loading="lazy"></figure>
+<figure class="big over cont"><img src="juventus-school-1.jpg" alt="Campagna Juventus Soccer School del secondo anno" loading="lazy"><figcaption style="left:30%;right:44%;top:3%"><b>Secondo anno</b>La campagna rinnovata.</figcaption></figure>
+<figure class="big over"><img src="juventus-player-1.jpg" alt="Cartoon dei giocatori per l'evento Player of the month" loading="lazy"><figcaption style="left:36%;right:3%"><b>Player of the month</b>Dall'illustrazione all'incontro con i tifosi: ogni mese un cartoon dedicato al giocatore protagonista, stampato sulle cartoline dell'evento.<div class="tags"><span>Advertising</span><span>Eventi</span></div></figcaption></figure>
+<figure class="big over padtop cont"><img src="juventus-player-2.jpg" alt="Evento Player of the month" loading="lazy"><figcaption style="left:31%;right:2%;top:0"><b>Player of the month · L'evento</b>Il giocatore del mese incontrava i tifosi nello Juventus Store e firmava le cartoline con il suo cartoon.</figcaption></figure>
+<figure class="big over pk"><figcaption style="position:static;margin:0 0 16px"><b>Special pack</b>Un'edizione limitata da collezione: la maglia autografata da tutti i campioni della Juventus, custodita in una confezione termoformata su misura.<div class="tags"><span>Design</span></div></figcaption><div class="pkimg"><img src="juventus-pack.jpg" alt="Special pack Juventus" loading="lazy" style="max-height:460px;object-fit:contain;margin:0 auto"></div></figure>
+</div>
+</section>
+
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,48px) clamp(20px,3vw,40px)}
+.card img{width:100%;aspect-ratio:2/1;object-fit:cover;background:var(--soft)}
+.card .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.card .two img{aspect-ratio:4/3}
+.card h3{font-size:30px;line-height:1.05;margin:0 0 4px}
+.card .media{margin-top:14px}
+.card .cl{font-size:14px;font-weight:700;color:var(--acc);margin:0 0 6px}
+.card p{margin:0;max-width:60ch}
+.juve figure:not(:first-child):not(.cont){border-top:2px solid var(--line);padding-top:18px}
+.juve figure.padtop{padding-top:100px}
+.juve .pkimg{position:relative}
+.juve .pk .le{position:absolute;top:2px;left:25%;font-style:italic;font-size:clamp(24px,3vw,38px);line-height:1;color:var(--acc)}
+@media(max-width:900px){.juve .pk .le{position:static;margin-bottom:12px}}
+.grid .card{border-top:2px solid var(--line);padding-top:18px}
+.ov{position:relative}
+.ov .cap{position:absolute}
+.ov .cap h3{margin-top:0}
+@media(max-width:900px){.juve figure.padtop{padding-top:0}.ov{display:flex;flex-direction:column}.ov .cap{position:static;order:-1;margin-bottom:12px}.juve .over{display:flex;flex-direction:column}.juve .over figcaption{order:-1;margin:0 0 12px!important}}
+.card.wide{grid-column:1/-1}
+.card.wide p{max-width:none}
+.card.wide img{aspect-ratio:auto;max-height:520px;object-fit:contain}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="wrap sec" aria-label="Altri progetti">
+
+<div class="grid">
+<article class="card wide"><h3 class="serif">La Stampa</h3><p class="cl">Cofanetto e campagna pubblicitaria</p><p>Dal prodotto alla campagna: cofanetto raccolta «Le Olimpiadi Invernali» e 60 pagine pubblicitarie sul quotidiano.</p><div class="tags"><span>Advertising</span><span>Design</span><span>Eventi</span></div><div class="media"><img src="olimpiadi.jpg" alt="Cofanetto Le Olimpiadi Invernali con DVD e libro" loading="lazy"></div></article>
+<article class="card wide"><h3 class="serif">Nike</h3><p class="cl">Comunicazione prodotto</p><p>Comunicazione prodotto per lo Juventus Store: serie di cartoline Nike.</p><div class="tags"><span>Advertising</span></div><div class="media"><img src="nike.jpg" alt="Cartoline prodotto Nike per la Juventus" loading="lazy"></div></article>
+<article class="card"><h3 class="serif">Polini, moto XP4</h3><p class="cl">Lancio di prodotto</p><p>Dal logo al press kit: evento di lancio della nuova moto da strada XP4, con immagine e allestimento.</p><div class="tags"><span>Advertising</span><span>Design</span><span>Eventi</span></div><div class="media"><img src="polini.jpg" alt="Press kit At the Speed Factory per Polini" loading="lazy"></div></article>
+<article class="card"><h3 class="serif">Da Manager a Leader</h3><p class="cl">Convention per HRD</p><p>Convention per oltre 600 manager italiani.</p><div class="tags"><span>Eventi</span></div><div class="media"><img src="hrd.jpg" alt="Convention Da Manager a Leader" loading="lazy"></div></article>
+<article class="card"><h3 class="serif">Subaru</h3><p class="cl">Grafica stand per Nuova Rekord</p><p>Grafica e immagine dello stand al Motor Show di Bologna e a EICMA di Milano.</p><div class="tags"><span>Eventi</span></div><div class="media"><img src="subaru.jpg" alt="Stand Subaru in fiera" loading="lazy"></div></article>
+<article class="card"><h3 class="serif">Suzuki</h3><p class="cl">Grafica stand per Nuova Rekord</p><p>Grafica e immagine dello stand al Motor Show di Bologna e a EICMA di Milano.</p><div class="tags"><span>Eventi</span></div><div class="media"><div class="two"><img src="suzuki-1.jpg" alt="Stand Suzuki con moto" loading="lazy"><img src="suzuki-2.jpg" alt="Stand Suzuki con moto da cross e quad" loading="lazy"></div></div></article>
+<article class="card"><h3 class="serif">RGTech</h3><p class="cl">Immagine e stand</p><p>Dal logo allo stand: immagine coordinata, brochure e allestimento fieristico.</p><div class="tags"><span>Advertising</span><span>Design</span><span>Eventi</span></div><div class="media"><div class="two"><img src="rgtech-1.jpg" alt="Stand RGTech con biglietti da visita" loading="lazy"><img src="rgtech-2.jpg" alt="Stand RGTech con modello di auto" loading="lazy"></div></div></article>
+<article class="card"><h3 class="serif">Snos Gallery Centre</h3><p class="cl">Apertura di un centro commerciale</p><p>Dall'immagine all'inaugurazione: identità, campagna pubblicitaria ed evento di apertura del centro commerciale.</p><div class="tags"><span>Advertising</span><span>Design</span><span>Eventi</span><span>Promozioni</span></div><div class="media"><div class="two"><img src="snos-3.jpg" alt="Inaugurazione di Snos Gallery Centre con il pubblico" loading="lazy"><img src="snos-2.jpg" alt="Presentazione sul palco all'apertura" loading="lazy"></div><img src="snos-1.jpg" alt="Allestimento di Snos Gallery Centre" loading="lazy" style="margin-top:8px;aspect-ratio:3/1"></div></article>
+<article class="card wide"><h3 class="serif">Alvegen</h3><p class="cl">Logo e packaging</p><p>Dal logo al packaging: identità visiva completa del marchio.</p><div class="tags"><span>Advertising</span><span>Design</span></div><div class="media"><img src="alvegen.jpg" alt="Logo e packaging Alvegen" loading="lazy"></div></article>
+</div>
+</section>
+
+<style>
+.aho{background:#0f0e0c;color:#f2eee8;margin-top:clamp(56px,7vw,96px)}
+.aho .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px clamp(24px,4vw,56px);align-items:start;padding-top:clamp(40px,6vw,80px);padding-bottom:clamp(40px,6vw,80px)}
+.aho .kick{color:#e2b75a}
+.aho h2{font-size:clamp(28px,3.4vw,44px);line-height:1.05;margin:4px 0 8px}
+.aho .tags{margin:0 0 16px}
+.aho .tags span{border-color:#f2eee8;color:#f2eee8}
+.aho p{margin:0 0 12px;max-width:58ch;color:#d9d3c8}
+.aho .logo{width:clamp(96px,11vw,140px);height:auto;aspect-ratio:1;flex:none}
+.ahohead{display:flex;align-items:center;gap:24px;grid-column:1/-1}
+.ahohead>div{min-width:0}
+.ahohead .tags{margin:0}
+.ahohead h2{font-size:clamp(32px,4.6vw,56px)}
+.nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}
+.nums div{border-top:1px solid #e2b75a;padding-top:8px}
+.nums b{display:block;font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:clamp(30px,3.4vw,42px);line-height:1;color:#fff}
+.nums span{font-size:14px;color:#cfc8bb}
+.btn{display:inline-block;background:#e2b75a;color:#141414;font-weight:700;text-decoration:none;padding:12px 20px;border-radius:99px;min-height:44px}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.phones{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.phones img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:18px;border:6px solid #2a2724}
+@media(max-width:760px){.aho .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="aho" aria-labelledby="oggi">
+<div class="wrap in">
+<div class="ahohead"><img class="logo" src="aho-logo.png" alt="Logo Amen Hallelujah Official"><div><h2 id="oggi" class="serif">Amen Hallelujah Official</h2><div class="tags"><span>Advertising</span><span>Design</span><span>Video</span><span>Social media</span><span>Web</span></div></div></div>
+<div>
+<p>Progetto discografico internazionale ideato e gestito in autonomia: i 150 Salmi in musica, in spagnolo e in inglese, su tutte le piattaforme.</p>
+<p>Dalla strategia alla realizzazione: direzione creativa, produzione video, social media, sito web, campagne email e un percorso di fidelizzazione di 28 giorni.</p>
+<div class="nums"><div><b>470.000+</b><span>ascolti su Amazon Music</span></div><div><b>51.000</b><span>ascoltatori su Amazon Music</span></div><div><b>150</b><span>Salmi in spagnolo</span></div><div><b>150</b><span>Salmi in inglese</span></div></div>
+<a class="btn" href="https://amenhallelujahofficial.github.io/">Visita il sito</a>
+</div>
+<div class="phones">
+<img src="aho-salmo23.jpg" alt="Video verticale del Salmo 23 in spagnolo" loading="lazy">
+<img src="aho-psalm91.jpg" alt="Video verticale del Psalm 91 in inglese" loading="lazy">
+</div>
+</div>
+</section>
+
+<style>
+.foot{padding-top:28px;padding-bottom:36px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px 24px;font-size:15px}
+.foot b{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:24px}
+</style>
+<footer class="wrap foot">
+<b>Laura Maria Zaccone</b>
+<span><a href="mailto:laurazaccone2@gmail.com">laurazaccone2@gmail.com</a> · +34 611 279 474 · +39 351 859 5365 · Formentera, Spagna</span>
+</footer>
+
+
+</body>
+</html>
